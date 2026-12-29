@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="434" viewBox="0 0 1040 434" font-family="Arial, sans-serif"><title>ISIC 2024 · Five-fold model comparison</title><rect width="1040" height="434" rx="18" fill="#f5f9fc"/>
+<text x="34" y="44" font-size="26" fill="#1c344a" font-weight="700">ISIC 2024   /   Five-fold model comparison</text>
+<text x="765" y="43" font-size="18" fill="#087866" font-weight="700">●  Best in each column</text>
+<text x="34" y="90" font-size="18" fill="#51687c" font-weight="700">Model</text>
+<text x="285" y="90" font-size="18" fill="#51687c" font-weight="700">Partial AUC</text>
+<text x="735" y="90" font-size="18" fill="#51687c" font-weight="700">AUROC</text>
+<text x="885" y="90" font-size="18" fill="#51687c" font-weight="700">AUPRC</text>
+<path d="M34 104H1000" stroke="#d7e2eb"/>
+<text x="34" y="133" font-size="19" fill="#1c344a" font-weight="600">LGKE-GNN</text>
+<rect x="285" y="119" width="330" height="12" rx="6" fill="#dce6ee"/><rect x="285" y="119" width="257.2175665860382" height="12" rx="6" fill="#0b947d"/>
+<text x="630" y="133" font-size="19" fill="#087866" font-weight="700">0.7794</text>
+<text x="735" y="133" font-size="19" fill="#087866" font-weight="700">0.9415</text>
+<text x="885" y="133" font-size="19" fill="#1c344a" font-weight="400">0.0708</text>
+<path d="M34 148H1000" stroke="#d7e2eb"/>
+<text x="34" y="177" font-size="19" fill="#1c344a" font-weight="600">Multimodal fusion</text>
+<rect x="285" y="163" width="330" height="12" rx="6" fill="#dce6ee"/><rect x="285" y="163" width="243.95771951980976" height="12" rx="6" fill="#759abd"/>
+<text x="630" y="177" font-size="19" fill="#1c344a" font-weight="400">0.7393</text>
+<text x="735" y="177" font-size="19" fill="#1c344a" font-weight="400">0.9328</text>
+<text x="885" y="177" font-size="19" fill="#087866" font-weight="700">0.0765</text>
+<path d="M34 192H1000" stroke="#d7e2eb"/>
+<text x="34" y="221" font-size="19" fill="#1c344a" font-weight="600">LightGBM</text>
+<rect x="285" y="207" width="330" height="12" rx="6" fill="#dce6ee"/><rect x="285" y="207" width="241.00702652152563" height="12" rx="6" fill="#759abd"/>
+<text x="630" y="221" font-size="19" fill="#1c344a" font-weight="400">0.7303</text>
+<text x="735" y="221" font-size="19" fill="#1c344a" font-weight="400">0.9324</text>
+<text x="885" y="221" font-size="19" fill="#1c344a" font-weight="400">0.0667</text>
+<path d="M34 236H1000" stroke="#d7e2eb"/>
+<text x="34" y="265" font-size="19" fill="#1c344a" font-weight="600">Swin-Tiny</text>
+<rect x="285" y="251" width="330" height="12" rx="6" fill="#dce6ee"/><rect x="285" y="251" width="211.78518393104068" height="12" rx="6" fill="#759abd"/>
+<text x="630" y="265" font-size="19" fill="#1c344a" font-weight="400">0.6418</text>
+<text x="735" y="265" font-size="19" fill="#1c344a" font-weight="400">0.9011</text>
+<text x="885" y="265" font-size="19" fill="#1c344a" font-weight="400">0.0471</text>
+<path d="M34 280H1000" stroke="#d7e2eb"/>
+<text x="34" y="309" font-size="19" fill="#1c344a" font-weight="600">MONET features</text>
+<rect x="285" y="295" width="330" height="12" rx="6" fill="#dce6ee"/><rect x="285" y="295" width="194.43421234070232" height="12" rx="6" fill="#759abd"/>
+<text x="630" y="309" font-size="19" fill="#1c344a" font-weight="400">0.5892</text>
+<text x="735" y="309" font-size="19" fill="#1c344a" font-weight="400">0.8826</text>
+<text x="885" y="309" font-size="19" fill="#1c344a" font-weight="400">0.0409</text>
+<path d="M34 324H1000" stroke="#d7e2eb"/>
+<text x="34" y="353" font-size="19" fill="#1c344a" font-weight="600">EfficientNet-B0</text>
+<rect x="285" y="339" width="330" height="12" rx="6" fill="#dce6ee"/><rect x="285" y="339" width="178.47487069747652" height="12" rx="6" fill="#759abd"/>
+<text x="630" y="353" font-size="19" fill="#1c344a" font-weight="400">0.5408</text>
+<text x="735" y="353" font-size="19" fill="#1c344a" font-weight="400">0.8734</text>
+<text x="885" y="353" font-size="19" fill="#1c344a" font-weight="400">0.0441</text>
+<text x="34" y="404" font-size="17" fill="#51687c" font-weight="400">Patient-level split   ·   Means across five test folds   ·   Partial AUC normalized for sensitivity ≥ 80%</text>
+</svg>
