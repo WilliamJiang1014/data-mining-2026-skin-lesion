@@ -7,7 +7,7 @@ Tongji University · Data Mining · Four-person team · 2026<br>
 
 Our team compared six models on ISIC 2024 using five patient-level folds. The graph model ranked lesions best at high sensitivity, while image and metadata fusion led on precision–recall area. I built a pipeline to standardize outputs across models and an interactive dashboard to compare their performance and explore individual predictions. The dashboard runs without a GPU, raw images or trained model weights.
 
-[Run the explorer](#run-the-explorer) · [My contributions](#my-contributions) · [Project report](数据挖掘论文及ppt/final_v4.pdf) · [中文说明与完整复现步骤](README.zh-CN.md)
+**[Try the interactive demo](https://williamjiang1014.github.io/data-mining-2026-skin-lesion/)** · [Run locally](#run-the-explorer) · [My contributions](#my-contributions) · [Project report](数据挖掘论文及ppt/final_v4.pdf) · [中文说明与完整复现步骤](README.zh-CN.md)
 
 ![ISIC results for six models. The graph model leads on partial AUC and AUROC, while multimodal fusion leads on AUPRC.](demo/comparison.svg)
 
@@ -33,7 +33,9 @@ The [model](src/skin_lesion_risk/models/adapters/graph.py) uses both the origina
 
 ## Run the explorer
 
-The [English edition](demo/explorer.py) reads the tables in this repository. No GPU, original images or trained weights are needed. From the repository root, use a fresh Python 3.13 environment.
+[Open the browser version](https://williamjiang1014.github.io/data-mining-2026-skin-lesion/) to explore the recorded results without installing anything.
+
+The [local Streamlit edition](demo/explorer.py) reads the tables in this repository. No GPU, original images or trained weights are needed. From the repository root, use a fresh Python 3.13 environment.
 
 ```bash
 python -m pip install -r demo/requirements.txt
