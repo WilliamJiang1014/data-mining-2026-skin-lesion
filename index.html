@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skin lesion screening · Model explorer</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #193247;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1180px;
+        margin: auto;
+        padding: 40px 4%;
+      }
+      a,
+      .brand {
+        color: #087567;
+      }
+      .brand {
+        letter-spacing: 0.14em;
+        font-weight: 750;
+        font-size: 12px;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
+        letter-spacing: -0.035em;
+      }
+      h1 {
+        font-size: clamp(30px, 4vw, 44px);
+        margin: 12px 0;
+      }
+      h2 {
+        font-size: clamp(22px, 3vw, 28px);
+      }
+      h3 {
+        font-size: 21px;
+      }
+      nav,
+      .row {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      nav {
+        margin: 24px 0;
+        border-bottom: 1px solid #d5e0e8;
+      }
+      button,
+      select {
+        color: inherit;
+        font: inherit;
+        border: 1px solid #cad8e3;
+        border-radius: 8px;
+        background: white;
+        padding: 9px 13px;
+        cursor: pointer;
+      }
+      button:hover,
+      button[aria-pressed="true"] {
+        color: #087567;
+        background: #ecf8f6;
+      }
+      nav button {
+        border: none;
+        border-radius: 0;
+        border-bottom: 3px solid transparent;
+      }
+      nav button[aria-pressed="true"] {
+        border-color: #087567;
+      }
+      small,
+      .note,
+      footer {
+        color: #50687b;
+        font-size: 14px;
+      }
+      .cards,
+      .grid {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        margin: 20px 0;
+      }
+      .grid {
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+      }
+      .grid > * {
+        min-width: 0;
+      }
+      .card,
+      details,
+      aside {
+        border: 1px solid #d5e0e8;
+        border-radius: 12px;
+        padding: 16px;
+      }
+      .card b {
+        display: block;
+        font-size: 29px;
+        font-weight: 600;
+      }
+      aside {
+        background: #f4f9fc;
+        border: 0;
+      }
+      summary {
+        font-weight: 600;
+        cursor: pointer;
+      }
+      details {
+        margin: 14px 0;
+      }
+      img {
+        width: 100%;
+        margin-top: 16px;
+      }
+      .scroll {
+        overflow: auto;
+      }
+      table {
+        width: 100%;
+        font-size: 14px;
+        border-collapse: collapse;
+        white-space: nowrap;
+      }
+      td,
+      th {
+        padding: 10px;
+        text-align: right;
+        border-bottom: 1px solid #dee7ee;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+      }
+      th {
+        background: #eff5fa;
+      }
+      label {
+        font-size: 14px;
+      }
+      select {
+        display: block;
+        font-size: 16px;
+        max-width: 100%;
+      }
+      input {
+        accent-color: #087567;
+      }
+      .primary {
+        color: white;
+        background: #087567;
+      }
+      .accent {
+        color: #087567;
+      }
+      footer {
+        margin-top: 32px;
+        border-top: 1px solid #ddd;
+        padding-top: 16px;
+      }
+      #controls {
+        margin: 16px 0;
+      }
+      #controls .row {
+        margin: 12px 0;
+      }
+      #plot {
+        width: 100%;
+        min-width: 0;
+      }
+      @media (max-width: 760px) {
+        main {
+          padding: 22px 4%;
+        }
+        .grid {
+          display: block;
+        }
+        .cards {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 9px;
+        }
+        .card {
+          padding: 10px;
+        }
+        .card b {
+          font-size: 23px;
+        }
+        nav {
+          gap: 0;
+        }
+        nav button {
+          width: 50%;
+          font-size: 14px;
+          padding: 10px 2px;
+        }
+        .row {
+          gap: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">TONGJI UNIVERSITY　 /　 DATA MINING　 /　 2026</div>
+      <h1>Multimodal skin lesion screening</h1>
+      <div class="note">
+        Explore precomputed model results on ISIC 2024 and PAD-UFES-20. Course
+        research only · No clinical use.
+      </div>
+      <div class="note">
+        Interactive explorer by <strong>Zhengyan Jiang</strong> ·
+        <a
+          href="https://github.com/WilliamJiang1014/data-mining-2026-skin-lesion"
+          >Project repository ↗</a
+        >
+      </div>
+      <nav aria-label="Explorer views"></nav>
+      <div id="controls"></div>
+      <div id="view"></div>
+      <footer>
+        ISIC 2024 &amp; PAD-UFES-20 · Precomputed results ·
+        <a href="plotly-LICENSE.txt">Plotly.js license</a>
+      </footer>
+    </main>
+    <script src="snapshot.js"></script>
+    <script src="plotly-basic.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

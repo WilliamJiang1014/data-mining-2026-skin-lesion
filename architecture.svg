@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="366" viewBox="0 0 1040 366" font-family="Arial, sans-serif">
+<title>LGKE-GNN · From lesion features to a risk score</title>
+<rect width="1040" height="366" rx="18" fill="#f5f9fc"/>
+<text x="30" y="42" font-weight="700" font-size="26" fill="#1c344a">LGKE-GNN   /   How the model scores a lesion</text>
+<rect x="30" y="68" width="264" height="268" rx="14" fill="white" stroke="#c9dae6"/>
+<text x="48" y="104" font-weight="700" font-size="21" fill="#3264ac">01   Lesion features</text>
+<rect x="334" y="68" width="354" height="268" rx="14" fill="white" stroke="#c9dae6"/>
+<text x="352" y="104" font-weight="700" font-size="21" fill="#3264ac">02   Graph context</text>
+<rect x="728" y="68" width="282" height="268" rx="14" fill="white" stroke="#c9dae6"/>
+<text x="746" y="104" font-weight="700" font-size="21" fill="#087567">03   Risk score</text>
+<path d="M295 202h34m-10 -9l10 9 -10 9" fill="none" stroke="#607f97" stroke-width="3"/>
+<path d="M689 202h34m-10 -9l10 9 -10 9" fill="none" stroke="#607f97" stroke-width="3"/>
+<rect x="48" y="127" width="228" height="42" rx="8" fill="#eaf2ff"/>
+<text x="64" y="155" font-weight="400" font-size="19" fill="#285387">Image features</text>
+<rect x="48" y="179" width="228" height="42" rx="8" fill="#eaf2ff"/>
+<text x="64" y="207" font-weight="400" font-size="19" fill="#285387">Clinical metadata</text>
+<text x="48" y="264" font-weight="400" font-size="18" fill="#1c344a">Project both inputs into</text>
+<text x="48" y="290" font-weight="400" font-size="18" fill="#1c344a">one vector per lesion.</text>
+<path d="M370 179L415 134" stroke="#3064ac" stroke-width="2.5"/><circle cx="415" cy="134" r="8" fill="#3064ac"/>
+<text x="430" y="140" font-weight="400" font-size="17" fill="#1c344a">Shared patient nodes</text>
+<path d="M370 179L415 164" stroke="#138775" stroke-width="2.5"/><circle cx="415" cy="164" r="8" fill="#138775"/>
+<text x="430" y="170" font-weight="400" font-size="17" fill="#1c344a">Attribute nodes</text>
+<path d="M370 179L415 194" stroke="#9958ab" stroke-width="2.5"/><circle cx="415" cy="194" r="8" fill="#9958ab"/>
+<text x="430" y="200" font-weight="400" font-size="17" fill="#1c344a">Visual &amp; metadata neighbors</text>
+<path d="M370 179L415 224" stroke="#bc7320" stroke-width="2.5"/><circle cx="415" cy="224" r="8" fill="#bc7320"/>
+<text x="430" y="230" font-weight="400" font-size="17" fill="#1c344a">Knowledge prototypes</text>
+<circle cx="370" cy="179" r="11" fill="#1c344a"/>
+<text x="352" y="264" font-weight="400" font-size="18" fill="#1c344a">GraphSAGE aggregates neighbors</text>
+<text x="352" y="290" font-weight="400" font-size="18" fill="#1c344a">separately for each relation.</text>
+<text x="746" y="143" font-weight="400" font-size="18" fill="#1c344a">The classifier combines</text>
+<circle cx="752" cy="172" r="4" fill="#138775"/>
+<text x="766" y="178" font-weight="400" font-size="18" fill="#1c344a">Initial lesion vector</text>
+<circle cx="752" cy="202" r="4" fill="#138775"/>
+<text x="766" y="208" font-weight="400" font-size="18" fill="#1c344a">Graph context</text>
+<circle cx="752" cy="232" r="4" fill="#138775"/>
+<text x="766" y="238" font-weight="400" font-size="18" fill="#1c344a">Prototype attention</text>
+<rect x="746" y="263" width="246" height="48" rx="8" fill="#087567"/>
+<text x="774" y="294" font-weight="700" font-size="20" fill="white">Risk score  ·  0 to 1</text>
+</svg>
